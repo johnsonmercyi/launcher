@@ -1,0 +1,21 @@
+/*Mobile First Style*/
+.wrapper {
+  width: 100%;
+  height: auto;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+
+  /* margin-top: 1rem; */
+}
+
+/*Devices larger than mobile phone*/
+@media (min-width: 576px) {
+
+}

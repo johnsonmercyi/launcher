@@ -1,0 +1,17 @@
+/*Mobile First Style*/
+.viewport {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+
+  color: white;  
+}
+
+/*Devices larger than mobile phone*/
+@media (min-width: 576px) {
+
+}

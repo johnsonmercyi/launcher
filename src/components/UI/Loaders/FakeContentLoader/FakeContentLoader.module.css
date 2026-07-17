@@ -1,0 +1,70 @@
+.fakeContentLoader {
+  width  : 100%;
+  height : 5rem;
+  padding: 1.5rem 1rem;
+
+  font-size     : 1rem;
+  font-weight   : 400;
+  letter-spacing: 1px;
+
+  margin-bottom: 2rem;
+
+  display        : flex;
+  flex-direction : column;
+  justify-content: space-evenly;
+  align-items    : center;
+}
+
+.fake1,
+.fake2 {
+  width        : 100%;
+  height       : 0.7rem;
+  background   : rgba(255, 255, 255, 0.1);
+  border-radius: 0.2rem;
+}
+
+.fake1 {
+  animation-name           : load1;
+  animation-duration       : 2s;
+  animation-timing-function: ease-in-out;
+  animation-delay          : 1s;
+  animation-iteration-count: infinite;
+}
+
+.fake2 {
+  width: 60%;
+
+  animation-name           : load2;
+  animation-duration       : 2s;
+  animation-timing-function: ease-in-out;
+  animation-delay          : 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes load1 {
+  0% {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  50% {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  100% {
+    background: rgba(255, 255, 255, 0.05);
+  }
+}
+
+@keyframes load2 {
+  0% {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  50% {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  100% {
+    background: rgba(255, 255, 255, 0.05);
+  }
+}

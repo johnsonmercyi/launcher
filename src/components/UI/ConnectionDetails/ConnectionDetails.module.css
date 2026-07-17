@@ -1,0 +1,25 @@
+/*Mobile First Style*/
+.connectionDetails {
+  width : 40vw;
+  height: auto;
+
+  position     : relative;
+  /* border-radius: 0.5rem; */
+  overflow: hidden;
+  margin-top: 2.5vw;
+}
+
+.connectionText {
+  padding-bottom: 2vw;
+  font-size     : 2.5vw;
+  color         : #06d6a0;
+  position      : relative;
+}
+
+.domainProps {
+  width : 100%;
+  height: auto;
+}
+
+/*Devices larger than mobile phone*/
+@media (min-width: 576px) {}

@@ -1,0 +1,18 @@
+/*Mobile First Style*/
+.text {
+  width: auto;
+  height: auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* padding: 0.5rem; */
+  position: relative;
+  top: 0;
+}
+
+/*Devices larger than mobile phone*/
+@media (min-width: 576px) {
+
+}
